@@ -1,0 +1,27 @@
+package com.example.todolist.common;
+
+import java.sql.Date;
+
+public class Utils {
+	// Todolist4 で追加
+	//	private static final SimpleDateFormat sdf = new SimpleDateFormat("yyyy-MM-dd");
+
+	public static Date str2date(String s) {
+		//		long ms = 0;
+		//		try {
+		//			ms = sdf.parse(s).getTime();
+		//		} catch (ParseException e) {
+		//			e.printStackTrace();
+		//		}
+		//		return new Date(ms);
+
+		Date date = null;
+
+		try {
+			date = Date.valueOf(s);
+		} catch (IllegalArgumentException e) {
+			e.printStackTrace();
+		}
+		return date;
+	}
+}
